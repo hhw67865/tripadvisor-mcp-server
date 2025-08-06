@@ -2,6 +2,10 @@
 
 This MCP server provides access to TripAdvisor data for planning vacations, finding attractions, restaurants, and hotels.
 
+<a href="https://glama.ai/mcp/servers/@hhw67865/tripadvisor-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@hhw67865/tripadvisor-mcp-server/badge" alt="TripAdvisor Vacation Planner Server MCP server" />
+</a>
+
 ## Features
 
 - Search for locations by name and category
